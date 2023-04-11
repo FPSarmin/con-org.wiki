@@ -1,3 +1,4 @@
 ## **UML диаграмма** ##
-![image](https://user-images.githubusercontent.com/73163876/230148562-2afdcc5a-a93a-4709-be25-8521d7d8c176.png)
+![image](https://user-images.githubusercontent.com/73163876/231087662-12f4e3a1-9929-4fe6-b669-47b11855a50a.png)
+
 
